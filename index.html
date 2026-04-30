@@ -1,22 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth no-js">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dra. Mariana | Clínica de Fonoaudiologia</title>
-    <meta name="description" content="Clínica de Fonoaudiologia focada em linguagem infantil, voz profissional e reabilitação auditiva.">
-    
+    <meta name="description"
+        content="Clínica de Fonoaudiologia focada em linguagem infantil, voz profissional e reabilitação auditiva.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <script>
         tailwind.config = {
             theme: {
@@ -70,18 +74,29 @@
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.5);
         }
-        
+
         .text-gradient {
             background: linear-gradient(135deg, #15803d 0%, #22c55e 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        .stagger-1 { transition-delay: 100ms; }
-        .stagger-2 { transition-delay: 200ms; }
-        .stagger-3 { transition-delay: 300ms; }
-        .stagger-4 { transition-delay: 400ms; }
-        
+        .stagger-1 {
+            transition-delay: 100ms;
+        }
+
+        .stagger-2 {
+            transition-delay: 200ms;
+        }
+
+        .stagger-3 {
+            transition-delay: 300ms;
+        }
+
+        .stagger-4 {
+            transition-delay: 400ms;
+        }
+
         /* Reveal Animation Logic - Progressive Enhancement */
         .reveal-ready .reveal {
             opacity: 0;
@@ -89,7 +104,7 @@
             transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
             will-change: opacity, transform;
         }
-        
+
         .reveal-ready .reveal.revealed {
             opacity: 1;
             transform: translateY(0);
@@ -111,6 +126,7 @@
         }
     </script>
 </head>
+
 <body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden selection:bg-brand-200 selection:text-brand-900">
 
     <!-- Navbar -->
@@ -118,32 +134,39 @@
         <div class="absolute inset-0 bg-white/80 backdrop-blur-md border-b border-white/20 shadow-sm" id="nav-bg"></div>
         <div class="max-w-7xl mx-auto px-6 py-4 relative z-10 flex justify-between items-center">
             <a href="#" class="flex items-center gap-2 group">
-                <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                <div
+                    class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
                     <i class="ph ph-waves text-2xl"></i>
                 </div>
-                <span class="font-display font-bold text-xl tracking-tight text-slate-900">Fono<span class="text-brand-600">Care</span></span>
+                <span class="font-display font-bold text-xl tracking-tight text-slate-900">Fono<span
+                        class="text-brand-600">Care</span></span>
             </a>
-            
+
             <div class="hidden md:flex items-center gap-8 font-medium text-slate-600">
                 <a href="#servicos" class="hover:text-brand-600 transition-colors">Serviços</a>
                 <a href="#sobre" class="hover:text-brand-600 transition-colors">Sobre</a>
                 <a href="#depoimentos" class="hover:text-brand-600 transition-colors">Depoimentos</a>
             </div>
 
-            <a href="#agendar" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-700 hover:shadow-glow transition-all duration-300 transform hover:-translate-y-0.5">
+            <a href="#agendar"
+                class="hidden md:inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-700 hover:shadow-glow transition-all duration-300 transform hover:-translate-y-0.5">
                 Agendar Consulta
             </a>
-            
-            <button class="md:hidden text-3xl text-slate-600 hover:text-brand-600 transition-colors" id="mobile-menu-btn">
+
+            <button class="md:hidden text-3xl text-slate-600 hover:text-brand-600 transition-colors"
+                id="mobile-menu-btn">
                 <i class="ph ph-list"></i>
             </button>
         </div>
-        
+
         <!-- Mobile Menu Overlay -->
-        <div class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[60] hidden opacity-0 transition-opacity duration-300" id="mobile-menu-overlay"></div>
-        <div class="fixed top-0 right-0 w-full max-w-sm h-full bg-white z-[70] translate-x-full transition-transform duration-300 shadow-2xl flex flex-col p-8" id="mobile-menu">
+        <div class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[60] hidden opacity-0 transition-opacity duration-300"
+            id="mobile-menu-overlay"></div>
+        <div class="fixed top-0 right-0 w-full max-w-sm h-full bg-white z-[70] translate-x-full transition-transform duration-300 shadow-2xl flex flex-col p-8"
+            id="mobile-menu">
             <div class="flex justify-between items-center mb-12">
-                <span class="font-display font-bold text-xl tracking-tight text-slate-900">Fono<span class="text-brand-600">Care</span></span>
+                <span class="font-display font-bold text-xl tracking-tight text-slate-900">Fono<span
+                        class="text-brand-600">Care</span></span>
                 <button class="text-3xl text-slate-600" id="mobile-menu-close">
                     <i class="ph ph-x"></i>
                 </button>
@@ -152,7 +175,8 @@
                 <a href="#servicos" class="mobile-link hover:text-brand-600">Serviços</a>
                 <a href="#sobre" class="mobile-link hover:text-brand-600">Sobre</a>
                 <a href="#depoimentos" class="mobile-link hover:text-brand-600">Depoimentos</a>
-                <a href="#agendar" class="mt-4 inline-flex items-center justify-center px-6 py-4 rounded-full bg-brand-600 text-white font-bold">
+                <a href="#agendar"
+                    class="mt-4 inline-flex items-center justify-center px-6 py-4 rounded-full bg-brand-600 text-white font-bold">
                     Agendar Consulta
                 </a>
             </nav>
@@ -163,35 +187,45 @@
     <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
         <!-- Background Elements -->
         <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
-            <div class="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] rounded-full bg-brand-100/50 blur-3xl opacity-60"></div>
-            <div class="absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] rounded-full bg-blue-50/50 blur-3xl opacity-60"></div>
+            <div
+                class="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] rounded-full bg-brand-100/50 blur-3xl opacity-60">
+            </div>
+            <div
+                class="absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] rounded-full bg-blue-50/50 blur-3xl opacity-60">
+            </div>
         </div>
 
         <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
             <div class="max-w-2xl">
-                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-50 text-brand-700 font-medium text-sm mb-6 reveal">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-50 text-brand-700 font-medium text-sm mb-6 reveal">
                     <span class="relative flex h-2.5 w-2.5">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-500"></span>
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-500"></span>
                     </span>
                     Atendimento Especializado
                 </div>
-                <h1 class="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6 text-slate-900 reveal stagger-1">
+                <h1
+                    class="font-display text-5xl lg:text-6xl font-bold leading-[1.1] mb-6 text-slate-900 reveal stagger-1">
                     Comunicação que <span class="text-gradient">conecta</span> e transforma vidas.
                 </h1>
                 <p class="text-lg text-slate-600 mb-10 leading-relaxed reveal stagger-2">
-                    Cuidado fonoaudiológico humanizado e baseado em evidências. Ajudamos crianças e adultos a expressarem seu máximo potencial com confiança e bem-estar.
+                    Cuidado fonoaudiológico humanizado e baseado em evidências. Ajudamos crianças e adultos a
+                    expressarem seu máximo potencial com confiança e bem-estar.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 reveal stagger-3">
-                    <a href="#agendar" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-700 hover:shadow-glow transition-all duration-300 transform hover:-translate-y-1">
+                    <a href="#agendar"
+                        class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-700 hover:shadow-glow transition-all duration-300 transform hover:-translate-y-1">
                         Agendar Consulta Agora
                         <i class="ph ph-arrow-right"></i>
                     </a>
-                    <a href="#servicos" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-slate-700 font-medium border border-slate-200 hover:border-brand-300 hover:text-brand-600 transition-colors">
+                    <a href="#servicos"
+                        class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-slate-700 font-medium border border-slate-200 hover:border-brand-300 hover:text-brand-600 transition-colors">
                         Conhecer Serviços
                     </a>
                 </div>
-                
+
                 <!-- Trust Indicators -->
                 <div class="mt-12 pt-8 border-t border-slate-200 flex items-center gap-8 reveal stagger-4">
                     <div>
@@ -207,12 +241,17 @@
             </div>
 
             <div class="relative lg:h-[600px] flex items-center justify-center reveal stagger-2">
-                <div class="absolute inset-0 bg-gradient-to-tr from-brand-100 to-transparent rounded-3xl transform rotate-3 scale-105 -z-10 transition-transform hover:rotate-6 duration-700"></div>
-                <img src="assets/hero.png" alt="Ambiente acolhedor da clínica" class="rounded-3xl shadow-soft object-cover w-full h-full animate-float">
-                
+                <div
+                    class="absolute inset-0 bg-gradient-to-tr from-brand-100 to-transparent rounded-3xl transform rotate-3 scale-105 -z-10 transition-transform hover:rotate-6 duration-700">
+                </div>
+                <img src="assets/hero.png" alt="Ambiente acolhedor da clínica"
+                    class="rounded-3xl shadow-soft object-cover w-full h-full animate-float">
+
                 <!-- Floating Badge -->
-                <div class="absolute -bottom-6 -left-6 glass-panel rounded-2xl p-4 flex items-center gap-4 shadow-xl animate-float" style="animation-delay: 2s;">
-                    <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 text-xl">
+                <div class="absolute -bottom-6 -left-6 glass-panel rounded-2xl p-4 flex items-center gap-4 shadow-xl animate-float"
+                    style="animation-delay: 2s;">
+                    <div
+                        class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 text-xl">
                         <i class="ph-fill ph-star"></i>
                     </div>
                     <div>
@@ -229,48 +268,61 @@
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-16 reveal">
                 <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-4">Áreas de Especialidade</h2>
-                <p class="text-slate-600 text-lg">Oferecemos tratamentos personalizados para diferentes necessidades, sempre com foco em resultados reais e duradouros.</p>
+                <p class="text-slate-600 text-lg">Oferecemos tratamentos personalizados para diferentes necessidades,
+                    sempre com foco em resultados reais e duradouros.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Service Card 1 -->
-                <div class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-1">
-                    <div class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
+                <div
+                    class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-1">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
                         <i class="ph ph-baby"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Linguagem Infantil</h3>
                     <p class="text-slate-600 leading-relaxed mb-6">
-                        Atrasos na fala, trocas de letras e dificuldades de aprendizagem. Estimulação precoce e lúdica para o desenvolvimento completo da criança.
+                        Atrasos na fala, trocas de letras e dificuldades de aprendizagem. Estimulação precoce e lúdica
+                        para o desenvolvimento completo da criança.
                     </p>
-                    <a href="#" class="inline-flex items-center gap-2 text-brand-600 font-medium group-hover:gap-3 transition-all">
+                    <a href="#"
+                        class="inline-flex items-center gap-2 text-brand-600 font-medium group-hover:gap-3 transition-all">
                         Saiba mais <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
 
                 <!-- Service Card 2 -->
-                <div class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-2">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                <div
+                    class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-2">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
                         <i class="ph ph-microphone-stage"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Voz Profissional</h3>
                     <p class="text-slate-600 leading-relaxed mb-6">
-                        Aprimoramento, reabilitação e preparo vocal para professores, cantores, palestrantes e profissionais que dependem da voz.
+                        Aprimoramento, reabilitação e preparo vocal para professores, cantores, palestrantes e
+                        profissionais que dependem da voz.
                     </p>
-                    <a href="#" class="inline-flex items-center gap-2 text-blue-600 font-medium group-hover:gap-3 transition-all">
+                    <a href="#"
+                        class="inline-flex items-center gap-2 text-blue-600 font-medium group-hover:gap-3 transition-all">
                         Saiba mais <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
 
                 <!-- Service Card 3 -->
-                <div class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-3">
-                    <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-purple-600 group-hover:text-white transition-all duration-300">
+                <div
+                    class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-soft hover:border-brand-100 transition-all duration-300 reveal stagger-3">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-purple-600 group-hover:text-white transition-all duration-300">
                         <i class="ph ph-ear"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Reabilitação Auditiva</h3>
                     <p class="text-slate-600 leading-relaxed mb-6">
-                        Treinamento auditivo, adaptação de aparelhos e terapia do processamento auditivo central (PAC) para melhor compreensão sonora.
+                        Treinamento auditivo, adaptação de aparelhos e terapia do processamento auditivo central (PAC)
+                        para melhor compreensão sonora.
                     </p>
-                    <a href="#" class="inline-flex items-center gap-2 text-purple-600 font-medium group-hover:gap-3 transition-all">
+                    <a href="#"
+                        class="inline-flex items-center gap-2 text-purple-600 font-medium group-hover:gap-3 transition-all">
                         Saiba mais <i class="ph ph-arrow-right"></i>
                     </a>
                 </div>
@@ -289,7 +341,8 @@
                     <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
                 </div>
                 <!-- Decorator element -->
-                <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-white rounded-full border-8 border-brand-50 flex items-center justify-center p-6 shadow-soft">
+                <div
+                    class="absolute -bottom-10 -right-10 w-48 h-48 bg-white rounded-full border-8 border-brand-50 flex items-center justify-center p-6 shadow-soft">
                     <div class="text-center">
                         <p class="font-display text-3xl font-bold text-brand-600 mb-1">CRFa</p>
                         <p class="text-sm text-slate-500 font-medium">12345-SP</p>
@@ -300,28 +353,35 @@
             <div class="reveal stagger-2">
                 <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-6">Sua voz em boas mãos.</h2>
                 <h3 class="text-xl text-brand-700 font-medium mb-6">Dra. Mariana Costa — Fonoaudióloga Especialista</h3>
-                
+
                 <div class="space-y-4 text-slate-600 leading-relaxed mb-8">
                     <p>
-                        Olá! Sou a Dra. Mariana, apaixonada por transformar vidas através da comunicação. Com mais de uma década de dedicação clínica, acredito em uma fonoaudiologia que acolhe, entende e respeita a individualidade de cada paciente.
+                        Olá! Sou a Dra. Mariana, apaixonada por transformar vidas através da comunicação. Com mais de
+                        uma década de dedicação clínica, acredito em uma fonoaudiologia que acolhe, entende e respeita a
+                        individualidade de cada paciente.
                     </p>
                     <p>
-                        Graduada pela Universidade Federal e com especialização em Linguagem e Voz, desenvolvi um método de atendimento integrativo que não apenas trata os sintomas, mas busca as causas raízes, promovendo um bem-estar global.
+                        Graduada pela Universidade Federal e com especialização em Linguagem e Voz, desenvolvi um método
+                        de atendimento integrativo que não apenas trata os sintomas, mas busca as causas raízes,
+                        promovendo um bem-estar global.
                     </p>
                     <p>
-                        Minha missão é criar um espaço seguro onde você ou seu filho(a) possam desenvolver suas habilidades de comunicação com leveza, alegria e, acima de tudo, resultados efetivos.
+                        Minha missão é criar um espaço seguro onde você ou seu filho(a) possam desenvolver suas
+                        habilidades de comunicação com leveza, alegria e, acima de tudo, resultados efetivos.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-2 gap-4 mb-8">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
                             <i class="ph ph-check"></i>
                         </div>
                         <span class="font-medium text-slate-800">Mestrado em Saúde</span>
                     </div>
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
                             <i class="ph ph-check"></i>
                         </div>
                         <span class="font-medium text-slate-800">Especialista em Voz</span>
@@ -335,8 +395,10 @@
     <section id="depoimentos" class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-16 reveal">
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-4">O que dizem nossos pacientes</h2>
-                <p class="text-slate-600 text-lg">Histórias reais de superação e transformação através da fonoaudiologia.</p>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 mb-4">O que dizem nossos pacientes
+                </h2>
+                <p class="text-slate-600 text-lg">Histórias reais de superação e transformação através da
+                    fonoaudiologia.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
@@ -344,13 +406,16 @@
                 <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative reveal stagger-1">
                     <div class="text-4xl text-brand-200 absolute top-6 right-8 font-serif">"</div>
                     <div class="flex gap-1 text-yellow-400 text-sm mb-4">
-                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                            class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
                     <p class="text-slate-700 italic mb-6 relative z-10">
-                        "O desenvolvimento do meu filho Lucas foi impressionante. Em poucos meses de terapia, ele começou a formar frases completas. O carinho e a paciência da doutora fizeram toda a diferença."
+                        "O desenvolvimento do meu filho Lucas foi impressionante. Em poucos meses de terapia, ele
+                        começou a formar frases completas. O carinho e a paciência da doutora fizeram toda a diferença."
                     </p>
                     <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
+                        <div
+                            class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
                             CS
                         </div>
                         <div>
@@ -364,13 +429,16 @@
                 <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative reveal stagger-2">
                     <div class="text-4xl text-brand-200 absolute top-6 right-8 font-serif">"</div>
                     <div class="flex gap-1 text-yellow-400 text-sm mb-4">
-                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                            class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
                     <p class="text-slate-700 italic mb-6 relative z-10">
-                        "Como professor, eu estava perdendo minha voz toda semana. O tratamento e os exercícios me devolveram a segurança para dar aulas. O espaço é maravilhoso e muito acolhedor."
+                        "Como professor, eu estava perdendo minha voz toda semana. O tratamento e os exercícios me
+                        devolveram a segurança para dar aulas. O espaço é maravilhoso e muito acolhedor."
                     </p>
                     <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
+                        <div
+                            class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
                             RM
                         </div>
                         <div>
@@ -384,13 +452,16 @@
                 <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative reveal stagger-3">
                     <div class="text-4xl text-brand-200 absolute top-6 right-8 font-serif">"</div>
                     <div class="flex gap-1 text-yellow-400 text-sm mb-4">
-                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                            class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
                     </div>
                     <p class="text-slate-700 italic mb-6 relative z-10">
-                        "Procurei a clínica por causa de um zumbido e dificuldade de entender as pessoas em lugares barulhentos. O treinamento auditivo mudou minha qualidade de vida."
+                        "Procurei a clínica por causa de um zumbido e dificuldade de entender as pessoas em lugares
+                        barulhentos. O treinamento auditivo mudou minha qualidade de vida."
                     </p>
                     <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
+                        <div
+                            class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 font-bold">
                             AF
                         </div>
                         <div>
@@ -409,14 +480,16 @@
             <div class="bg-slate-900 rounded-[3rem] p-10 md:p-16 text-center relative overflow-hidden">
                 <div class="absolute top-0 right-0 w-64 h-64 bg-brand-500/20 rounded-full blur-3xl"></div>
                 <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/20 rounded-full blur-3xl"></div>
-                
-                <h2 class="font-display text-3xl md:text-5xl font-bold text-white mb-6 relative z-10">Pronto para dar o primeiro passo?</h2>
+
+                <h2 class="font-display text-3xl md:text-5xl font-bold text-white mb-6 relative z-10">Pronto para dar o
+                    primeiro passo?</h2>
                 <p class="text-slate-300 text-lg mb-10 max-w-2xl mx-auto relative z-10">
                     Agende uma avaliação e vamos construir juntos o melhor caminho para a sua comunicação e bem-estar.
                 </p>
-                
+
                 <div class="flex flex-col sm:flex-row justify-center gap-4 relative z-10">
-                    <a href="https://wa.me/5511999999999" target="_blank" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-500 text-white font-bold hover:bg-brand-400 hover:shadow-[0_0_20px_rgba(34,197,94,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    <a href="https://wa.me/5511999999999" target="_blank"
+                        class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-500 text-white font-bold hover:bg-brand-400 hover:shadow-[0_0_20px_rgba(34,197,94,0.4)] transition-all duration-300 transform hover:-translate-y-1">
                         <i class="ph-fill ph-whatsapp text-xl"></i>
                         Agendar pelo WhatsApp
                     </a>
@@ -434,13 +507,15 @@
                         <div class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center">
                             <i class="ph ph-waves text-xl"></i>
                         </div>
-                        <span class="font-display font-bold text-lg tracking-tight text-slate-900">Fono<span class="text-brand-600">Care</span></span>
+                        <span class="font-display font-bold text-lg tracking-tight text-slate-900">Fono<span
+                                class="text-brand-600">Care</span></span>
                     </a>
                     <p class="text-slate-500 text-sm leading-relaxed">
-                        Clínica especializada em fonoaudiologia humanizada, focada no desenvolvimento e reabilitação da comunicação de crianças e adultos.
+                        Clínica especializada em fonoaudiologia humanizada, focada no desenvolvimento e reabilitação da
+                        comunicação de crianças e adultos.
                     </p>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold text-slate-900 mb-4">Links Rápidos</h4>
                     <ul class="space-y-3 text-sm text-slate-500">
@@ -464,7 +539,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <i class="ph ph-map-pin text-brand-600 mt-0.5 text-lg"></i>
-                            Av. Paulista, 1000 - Bela Vista<br>São Paulo - SP
+                            capão Redondo <br>São Paulo - SP
                         </li>
                     </ul>
                 </div>
@@ -472,19 +547,22 @@
                 <div>
                     <h4 class="font-bold text-slate-900 mb-4">Redes Sociais</h4>
                     <div class="flex gap-3">
-                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
                             <i class="ph ph-instagram-logo text-xl"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
                             <i class="ph ph-facebook-logo text-xl"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-brand-50 hover:text-brand-600 hover:border-brand-200 transition-all">
                             <i class="ph ph-linkedin-logo text-xl"></i>
                         </a>
                     </div>
                 </div>
             </div>
-            
+
             <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
                 <p class="text-sm text-slate-500">
                     &copy; 2026 FonoCare. Todos os direitos reservados.
@@ -503,7 +581,7 @@
             // Navbar blur effect on scroll
             const navbar = document.getElementById('navbar');
             const navBg = document.getElementById('nav-bg');
-            
+
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 20) {
                     navBg.classList.add('shadow-md');
@@ -541,7 +619,7 @@
             // Reveal animations
             const observerOptions = {
                 root: null,
-                rootMargin: '0px 0px -50px 0px', 
+                rootMargin: '0px 0px -50px 0px',
                 threshold: 0.01 // Very low threshold to ensure reveal
             };
 
@@ -555,7 +633,7 @@
             }, observerOptions);
 
             const revealElements = document.querySelectorAll('.reveal');
-            
+
             if (revealElements.length > 0 && 'IntersectionObserver' in window) {
                 revealElements.forEach(el => observer.observe(el));
             } else {
@@ -564,4 +642,5 @@
         });
     </script>
 </body>
+
 </html>
